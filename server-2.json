@@ -1,0 +1,14 @@
+{
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "description": "Deconstruct discourse: hidden premise, language game, stopping point, reductio, opening question.",
+    "name": "io.github.logolis/logolisi",
+    "remotes": [
+        {
+            "type": "streamable-http",
+            "url": "https://discourse-architecture.discourse-lab.workers.dev/mcp"
+        }
+    ],
+    "title": "LOGOLISI",
+    "version": "1.12.0",
+    "websiteUrl": "https://discourse-architecture.discourse-lab.workers.dev/"
+}
